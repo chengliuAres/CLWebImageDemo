@@ -1,3 +1,5 @@
+
+
 # CLWebImageDemo
 提供一个类似SDWebImage图片异步加载框架的简单设计思路
 
@@ -20,7 +22,4 @@
 
 ### 编写思路：
 
-[简书链接]<https://www.jianshu.com/p/7edb18d3442c>
-
-
-
+[简书链接](https://www.jianshu.com/p/7edb18d3442c)
